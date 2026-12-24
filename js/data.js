@@ -4,12 +4,12 @@ const PORTFOLIO_DATA = {
   profil: {
     brand: "Raihan Nusantara",
     nama: "Raihan Nusantara",
-    peran: "Undergraduate Teknik Informatika",
+    peran: "S1 Teknik Informatika",
     domisili: "Pamulang, Tangerang Selatan",
     deskripsi:
-      "Mahasiswa Teknik Informatika Universitas Pamulang dengan pengalaman di bidang gudang, logistik, pengelolaan stok, dan pengumpulan data lapangan. Terbiasa memeriksa jumlah, kualitas, dan kondisi barang sesuai prosedur serta memenuhi tenggat waktu. Memiliki bekal pengembangan aplikasi internal berbasis web (PHP, MySQL, Bootstrap) yang membantu pengolahan data operasional. Teliti, cepat belajar, dan nyaman bekerja dalam tim.",
+      "Saya merupakan lulusan S1 Teknik Informatika Universitas Pamulang dengan minat di bidang teknologi informasi, pengembangan website, dan pengelolaan data. Memiliki pengalaman dalam mengembangkan aplikasi berbasis web serta memahami penggunaan PHP, C++, Python, Laravel, Django, MySQL, HTML, CSS, dan JavaScript. Pribadi yang teliti, bertanggung jawab, mampu bekerja secara individu maupun tim, serta memiliki semangat belajar dan beradaptasi yang tinggi.",
     foto: "assets/img/foto.jpg",
-    cv: "assets/cv/cv.pdf"
+    cv: "assets/cv/cv.html"
   },
 
   kontak: [
@@ -82,6 +82,10 @@ const PORTFOLIO_DATA = {
       "MySQL",
       "HTML",
       "CSS",
+      "Python",
+      "C++",
+      "Laravel",
+      "Django",
       "JavaScript",
       "Bootstrap",
       "Pengelolaan Database",
@@ -108,7 +112,25 @@ const PORTFOLIO_DATA = {
   },
 
   proyek: [
-    // Belum ada data proyek di assets/proyek/. Tambahkan info.txt & screenshot di assets/proyek/<nama-proyek>/ lalu daftarkan di sini.
+    {
+      id: "ute-journey",
+      judul: "UTE Journey — Trading Journal Platform",
+      deskripsiSingkat:
+        "Aplikasi web trading journal multi-user untuk mencatat transaksi, menganalisis performa, mengelola target bulanan, dan menghitung ukuran lot.",
+      deskripsi:
+        "UTE Journey membantu trader mengevaluasi aktivitas trading melalui pencatatan detail setiap transaksi, analitik performa dan kalender trading. Aplikasi ini juga menyediakan kalkulator risiko, target bulanan, serta ekspor laporan.",
+      peran: "Pengembang aplikasi web",
+      fiturUtama: [
+        "Pencatatan transaksi beserta strategi, emosi, evaluasi, dan screenshot chart.",
+        "Dashboard analitik dengan win rate, profit factor, equity curve, dan ringkasan performa.",
+        "Kalender trading, kalkulator ukuran lot dan risiko, serta target bulanan.",
+        "Ekspor catatan transaksi ke CSV dan laporan ke PDF."
+      ],
+      teknologi: ["PHP", "JavaScript", "FullCalendar"],
+      screenshots: ["https://utejourney.my-board.org/assets/img/dashboard-preview.png"],
+      linkDemo: "https://utejourney.my-board.org/",
+      linkGithub: ""
+    }
   ],
 
   sertifikat: [

@@ -16,7 +16,8 @@ Website portofolio statis menggunakan HTML, CSS, dan JavaScript murni dengan pat
 │   ├── img/
 │   │   └── foto.jpg     # Foto profil (masukkan sendiri)
 │   ├── cv/
-│   │   └── cv.pdf       # File CV (masukkan sendiri)
+│   │   ├── cv.html      # CV yang bisa dicetak/disimpan sebagai PDF
+│   │   └── cv.pdf       # PDF CV lama
 │   ├── sertifikat/      # File gambar/PDF sertifikat (masukkan sendiri)
 │   └── proyek/
 │       ├── proyek-1/
@@ -26,6 +27,12 @@ Website portofolio statis menggunakan HTML, CSS, dan JavaScript murni dengan pat
 │       └── proyek-2/
 └── README.md
 ```
+
+## Hosting di GitHub Pages
+
+Workflow `.github/workflows/deploy-pages.yml` menerbitkan website otomatis setiap ada push ke branch `main` (atau bisa dijalankan manual dari tab **Actions**). Pastikan repo publik jika menggunakan GitHub Free, lalu aktifkan **Settings → Pages → Build and deployment → GitHub Actions** bila belum otomatis.
+
+Setelah workflow berhasil, website tersedia di `https://raihannusantara-sketch.github.io/portofolio-raihan/`. Konten website dan file yang ada di repo dapat diakses publik.
 
 ## Aturan Penamaan & Path
 

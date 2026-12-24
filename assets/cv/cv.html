@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Curriculum vitae Raihan Nusantara">
+  <title>CV - Raihan Nusantara</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #202b35;
+      background: #e9edf1;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      font-size: 10pt;
+      line-height: 1.45;
+    }
+
+    .page {
+      width: min(100%, 210mm);
+      min-height: 297mm;
+      margin: 0 auto;
+      padding: 17mm 18mm;
+      background: #fff;
+      box-shadow: 0 8px 32px rgba(20, 35, 50, .14);
+    }
+
+    header {
+      padding-bottom: 14px;
+      border-bottom: 3px solid #176b68;
+    }
+
+    h1 {
+      margin: 0;
+      color: #173c4a;
+      font-size: 25pt;
+      letter-spacing: .3px;
+      line-height: 1.1;
+    }
+
+    .role {
+      margin: 5px 0 9px;
+      color: #176b68;
+      font-size: 11pt;
+      font-weight: 700;
+    }
+
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 16px;
+      color: #43515d;
+      font-size: 9pt;
+    }
+
+    .contact a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    section { margin-top: 15px; }
+
+    h2 {
+      margin: 0 0 7px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid #cbd6dc;
+      color: #176b68;
+      font-size: 11pt;
+      letter-spacing: .6px;
+      text-transform: uppercase;
+    }
+
+    p { margin: 0; }
+
+    .entry { margin: 0 0 9px; }
+
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: baseline;
+    }
+
+    .entry-title { font-weight: 700; }
+
+    .period {
+      flex: 0 0 auto;
+      color: #586874;
+      font-size: 9pt;
+    }
+
+    .organization { color: #43515d; }
+
+    ul {
+      margin: 4px 0 0;
+      padding-left: 17px;
+    }
+
+    li { margin: 2px 0; }
+
+    .skill-line { margin: 3px 0; }
+
+    .skill-line strong { color: #263f4c; }
+
+    .certifications { color: #43515d; }
+
+    .print-button {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      padding: 11px 16px;
+      border: 0;
+      border-radius: 6px;
+      background: #176b68;
+      color: #fff;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    @media (max-width: 600px) {
+      body { padding: 0; }
+      .page { min-height: 100vh; padding: 28px 22px; }
+      .entry-head { align-items: flex-start; }
+    }
+
+    @page { size: A4; margin: 0; }
+
+    @media print {
+      :root, body { background: #fff; }
+      body { padding: 0; font-size: 9.5pt; }
+      .page {
+        width: 210mm;
+        min-height: 297mm;
+        padding: 16mm 18mm;
+        box-shadow: none;
+      }
+      .print-button { display: none; }
+      a { color: inherit; text-decoration: none; }
+      section, .entry { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <h1>Raihan Nusantara</h1>
+      <p class="role">Mahasiswa Teknik Informatika | Web Developer</p>
+      <div class="contact">
+        <a href="mailto:raihannusantara@gmail.com">raihannusantara@gmail.com</a>
+        <a href="tel:085693088633">085693088633</a>
+        <span>Pamulang, Tangerang Selatan</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>Profil</h2>
+      <p>Mahasiswa Teknik Informatika Universitas Pamulang dengan pengalaman mengembangkan dan memelihara aplikasi web internal menggunakan PHP, MySQL, HTML, CSS, JavaScript, dan Bootstrap. Memiliki pengalaman operasional di bidang gudang, logistik, pengelolaan stok, dan pengumpulan data lapangan. Teliti, cepat belajar, dan terbiasa bekerja sama untuk menyelesaikan tugas sesuai prosedur dan tenggat waktu.</p>
+    </section>
+
+    <section>
+      <h2>Pengalaman</h2>
+      <article class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Web Developer Intern</span>
+          <span class="period">Maret 2026 – September 2026</span>
+        </div>
+        <p class="organization">PT Meraki Cipta Rasa</p>
+        <ul>
+          <li>Mengembangkan dan memelihara fitur aplikasi web internal menggunakan PHP, MySQL, HTML, CSS, dan Bootstrap.</li>
+          <li>Mengelola data pada database, membantu merancang antarmuka, serta menguji fitur dan memperbaiki bug.</li>
+          <li>Berkoordinasi dengan tim untuk menyesuaikan aplikasi dengan kebutuhan operasional.</li>
+        </ul>
+      </article>
+      <article class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Staff Gudang &amp; Packing</span>
+          <span class="period">Agustus 2024 – Desember 2025</span>
+        </div>
+        <p class="organization">PT Meraki Cipta Rasa</p>
+        <ul>
+          <li>Menyiapkan pesanan, mengecek jumlah dan kondisi barang, serta membantu packing dan penataan barang untuk pengiriman.</li>
+          <li>Bekerja sama dengan tim operasional untuk menjaga kelancaran proses produksi dan pengiriman.</li>
+        </ul>
+      </article>
+      <article class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Surveyor</span>
+          <span class="period">April 2023 – September 2023</span>
+        </div>
+        <p class="organization">Lembaga Survei Indonesia</p>
+        <ul>
+          <li>Mengumpulkan data lapangan melalui wawancara dan kuesioner, lalu menyerahkan hasil secara akurat dan tepat waktu.</li>
+        </ul>
+      </article>
+      <article class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Event Crew – Persiapan Logistik</span>
+          <span class="period">Juni 2022 – Desember 2022</span>
+        </div>
+        <p class="organization">Bank Indonesia</p>
+        <ul>
+          <li>Menyiapkan dan mendistribusikan perlengkapan acara, serta berkoordinasi dengan tim agar kebutuhan tersedia sesuai jadwal.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section>
+      <h2>Pendidikan</h2>
+      <article class="entry">
+        <div class="entry-head">
+          <span class="entry-title">S1 Teknik Informatika</span>
+          <span class="period">2022 – Sekarang</span>
+        </div>
+        <p class="organization">Universitas Pamulang | IPK 3.00</p>
+      </article>
+      <article class="entry">
+        <div class="entry-head">
+          <span class="entry-title">MAN 11 Jakarta</span>
+          <span class="period">2019 – 2022</span>
+        </div>
+        <p class="organization">Pendidikan Menengah Atas</p>
+      </article>
+    </section>
+
+    <section>
+      <h2>Keahlian</h2>
+      <p class="skill-line"><strong>Teknis:</strong> PHP, MySQL, HTML, CSS, JavaScript, Bootstrap, pengelolaan database, pengembangan aplikasi web, Microsoft Office.</p>
+      <p class="skill-line"><strong>Operasional:</strong> Pengelolaan stok dan logistik, penyiapan pesanan dan packing, pengecekan kualitas dan jumlah barang, pengumpulan dan pengolahan data.</p>
+      <p class="skill-line"><strong>Personal:</strong> Koordinasi dan kerja sama tim, teliti, disiplin, bertanggung jawab, adaptif, memenuhi tenggat waktu.</p>
+    </section>
+
+    <section>
+      <h2>Sertifikat &amp; Seminar Pilihan</h2>
+      <ul class="certifications">
+        <li>Transformasi Penelitian Cerdas melalui Integrasi AI, Data Science, dan IoT — Universitas Pamulang, 2026.</li>
+        <li>Preparing Future Talent for the Artificial Intelligence Era — Universitas Pamulang, 2026.</li>
+        <li>Professional Discipline for Ethical AI and Critical Thinking in Informatics — Universitas Pamulang, 2026.</li>
+        <li>Leadership, Creativity, and Digital Personal Branding in the Era of AI — Universitas Pamulang, 2025.</li>
+      </ul>
+    </section>
+  </main>
+  <button class="print-button" type="button" onclick="window.print()">Cetak / Simpan PDF</button>
+</body>
+</html>
