@@ -30,7 +30,7 @@ Website portofolio statis menggunakan HTML, CSS, dan JavaScript murni dengan pat
 
 ## Hosting di GitHub Pages
 
-Workflow `.github/workflows/deploy-pages.yml` menerbitkan website otomatis setiap ada push ke branch `main` (atau bisa dijalankan manual dari tab **Actions**). Pastikan repo publik jika menggunakan GitHub Free, lalu aktifkan **Settings → Pages → Build and deployment → GitHub Actions** bila belum otomatis.
+Workflow `.github/workflows/deploy-pages.yml` mengaktifkan GitHub Pages dan menerbitkan website otomatis setiap ada push ke branch `main` (atau bisa dijalankan manual dari tab **Actions**). Pastikan repo publik jika menggunakan GitHub Free.
 
 Setelah workflow berhasil, website tersedia di `https://raihannusantara-sketch.github.io/portofolio-raihan/`. Konten website dan file yang ada di repo dapat diakses publik.
 
