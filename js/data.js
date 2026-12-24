@@ -7,7 +7,7 @@ const PORTFOLIO_DATA = {
     peran: "S1 Teknik Informatika",
     domisili: "Pamulang, Tangerang Selatan",
     deskripsi:
-      "Saya merupakan lulusan S1 Teknik Informatika Universitas Pamulang dengan minat di bidang teknologi informasi, pengembangan website, dan pengelolaan data. Memiliki pengalaman dalam mengembangkan aplikasi berbasis web serta memahami penggunaan PHP, C++, Python, Laravel, Django, MySQL, HTML, CSS, dan JavaScript. Pribadi yang teliti, bertanggung jawab, mampu bekerja secara individu maupun tim, serta memiliki semangat belajar dan beradaptasi yang tinggi.",
+      "Saya merupakan mahasiswa S1 Teknik Informatika di Universitas Pamulang yang memiliki minat di bidang teknologi informasi, pengembangan website, dan pengelolaan data. Memiliki pengalaman dalam mengembangkan aplikasi berbasis web serta memahami penggunaan PHP, C++, Python, Laravel, Django, MySQL, HTML, CSS, dan JavaScript. Pribadi yang teliti, bertanggung jawab, mampu bekerja secara individu maupun tim, serta memiliki semangat belajar dan beradaptasi yang tinggi.",
     foto: "assets/img/foto.jpg",
     cv: "assets/cv/cv.html"
   },
@@ -20,7 +20,7 @@ const PORTFOLIO_DATA = {
 
   pengalaman: [
     {
-      posisi: "Web Developer Intern",
+      posisi: "Web Developer",
       instansi: "PT Meraki Cipta Rasa",
       periode: "Maret 2026 – September 2026",
       poin: [
@@ -67,7 +67,7 @@ const PORTFOLIO_DATA = {
     {
       institusi: "Universitas Pamulang",
       keterangan: "S1 Teknik Informatika | IPK 3.00",
-      periode: "2022 – Sekarang"
+      periode: "2022 – 2027"
     },
     {
       institusi: "MAN 11 Jakarta",

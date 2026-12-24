@@ -3,6 +3,9 @@ document.addEventListener("DOMContentLoaded", () => {
   const THEME_KEY = "raihan_portfolio_theme";
   const CMS_HIDE_KEY = "raihan_portfolio_hide_nav_cms";
   const MAX_INITIAL_CERTS = 6;
+  const isLocalEditor =
+    window.location.protocol === "file:" ||
+    ["localhost", "127.0.0.1", "::1"].includes(window.location.hostname);
 
   const baseData = typeof PORTFOLIO_DATA !== "undefined" ? cloneData(PORTFOLIO_DATA) : getEmptyData();
   let state = loadState();
@@ -51,6 +54,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function loadState() {
+    if (!isLocalEditor) return normalizeData(baseData);
     try {
       const saved = localStorage.getItem(STORAGE_KEY);
       if (saved) {
@@ -71,6 +75,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function persistState(message) {
+    if (!isLocalEditor) return;
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
     } catch (_) {
@@ -171,11 +176,13 @@ document.addEventListener("DOMContentLoaded", () => {
   function applyCmsButtonVisibility() {
     let hide = false;
     try {
-      hide = localStorage.getItem(CMS_HIDE_KEY) === "1";
+      hide = !isLocalEditor || localStorage.getItem(CMS_HIDE_KEY) === "1";
     } catch (_) {}
     const btn = document.getElementById("btn-open-cms");
     if (btn) btn.hidden = hide;
-    document.querySelectorAll(".cms-inline-trigger").forEach((el) => {
+    const footerBtn = document.getElementById("footer-open-cms");
+    if (footerBtn) footerBtn.hidden = hide;
+    document.querySelectorAll(".cms-inline-trigger, [data-open-cms-tab]").forEach((el) => {
       el.hidden = hide;
     });
   }
@@ -677,6 +684,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // 6. CMS STUDIO
   // =========================================================
   function updateSyncStatus() {
+    if (!isLocalEditor) return;
     const el = document.getElementById("cms-sync-status");
     if (!el) return;
     el.textContent = hasLocalOverrides()
@@ -685,6 +693,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function openCms(tab = "proyek") {
+    if (!isLocalEditor) return;
     const modal = document.getElementById("cms-modal");
     if (!modal) return;
     activeCmsTab = tab;
@@ -1580,6 +1589,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
   function bindDynamicCmsTriggers(root) {
     root.querySelectorAll("[data-open-cms-tab]").forEach((btn) => {
+      if (!isLocalEditor) {
+        btn.hidden = true;
+        return;
+      }
       btn.addEventListener("click", () => {
         openCms(btn.getAttribute("data-open-cms-tab") || "proyek");
       });
@@ -1676,7 +1689,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const hash = window.location.hash.toLowerCase();
     const params = new URLSearchParams(window.location.search);
-    if (hash === "#cms" || hash === "#admin" || params.has("cms") || params.has("admin")) {
+    if (isLocalEditor && (hash === "#cms" || hash === "#admin" || params.has("cms") || params.has("admin"))) {
       openCms("proyek");
     }
   }

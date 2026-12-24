@@ -41,11 +41,11 @@ Setelah workflow berhasil, website tersedia di `https://raihannusantara-sketch.g
 
 ## Mengelola Konten Lewat CMS Studio
 
-Website ini memiliki **CMS Studio bawaan** tanpa perlu backend atau login server:
+Website ini memiliki **CMS Studio lokal** tanpa perlu backend atau login server. CMS hanya aktif saat website dibuka lewat `file://` atau `localhost`; pada hosting publik, kontrol CMS disembunyikan dan data selalu dibaca dari `js/data.js`.
 
-1. Klik tombol **`+ Kelola CMS`** di navbar (atau **`+ Tambah Proyek` / `+ Tambah Sertifikat`** langsung di halaman, atau buka URL `#cms`).
+1. Buka website secara lokal melalui `file://` atau `localhost`, lalu klik **`+ Kelola CMS`** (atau buka URL `#cms`). Kontrol CMS tidak tersedia di hosting publik.
 2. Tambah, edit, atau hapus **Proyek**, **Sertifikat**, **Pengalaman**, **Pendidikan**, **Keahlian**, maupun **Profil & Kontak**. Upload gambar di CMS akan dikompres otomatis.
-3. Setiap perubahan langsung tampil dan tersimpan otomatis di browser (`localStorage`).
+3. Saat dikelola secara lokal, perubahan langsung tampil dan tersimpan di browser (`localStorage`).
 4. Untuk mempublikasikan perubahan ke **GitHub Pages** agar terlihat oleh semua pengunjung:
    - Buka tab **Publish / Backup** di CMS Studio.
    - Klik **Simpan ke `js/data.js`** (atau **Download `data.js`**) lalu timpa file `js/data.js` di folder proyek sebelum commit & push.

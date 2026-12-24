@@ -41,6 +41,7 @@
           type="button"
           class="btn btn-cms btn-sm"
           id="btn-open-cms"
+          hidden
           title="Buka CMS Studio untuk tambah & edit data"
         >
           <span aria-hidden="true">+</span> Kelola CMS
@@ -109,7 +110,7 @@
             <h2 class="section-title">Pengalaman &amp; Latar Belakang</h2>
             <p class="section-subtitle">Pengalaman kerja, pendidikan, serta keahlian teknis dan operasional.</p>
           </div>
-          <button type="button" class="btn btn-outline btn-sm cms-inline-trigger" data-cms-tab="pengalaman">
+          <button type="button" class="btn btn-outline btn-sm cms-inline-trigger" data-cms-tab="pengalaman" hidden>
             + Tambah Pengalaman
           </button>
         </div>
@@ -120,7 +121,7 @@
           <div class="resume-panel">
             <div class="panel-head">
               <h3 class="resume-panel-title">Pendidikan</h3>
-              <button type="button" class="btn-link cms-inline-trigger" data-cms-tab="pendidikan">+ Tambah</button>
+              <button type="button" class="btn-link cms-inline-trigger" data-cms-tab="pendidikan" hidden>+ Tambah</button>
             </div>
             <div class="edu-list" id="pendidikan-list"></div>
           </div>
@@ -128,7 +129,7 @@
           <div class="resume-panel">
             <div class="panel-head">
               <h3 class="resume-panel-title">Keahlian</h3>
-              <button type="button" class="btn-link cms-inline-trigger" data-cms-tab="keahlian">+ Tambah</button>
+              <button type="button" class="btn-link cms-inline-trigger" data-cms-tab="keahlian" hidden>+ Tambah</button>
             </div>
             <div class="skills-wrap" id="keahlian-list"></div>
           </div>
@@ -145,7 +146,7 @@
             <h2 class="section-title">Proyek Web</h2>
             <p class="section-subtitle">Kumpulan aplikasi dan proyek yang pernah dibangun.</p>
           </div>
-          <button type="button" class="btn btn-primary btn-sm cms-inline-trigger" data-cms-tab="proyek">
+          <button type="button" class="btn btn-primary btn-sm cms-inline-trigger" data-cms-tab="proyek" hidden>
             + Tambah Proyek
           </button>
         </div>
@@ -163,7 +164,7 @@
             <h2 class="section-title">Sertifikat</h2>
             <p class="section-subtitle">Dikelompokkan per kategori dan diurutkan dari yang terbaru.</p>
           </div>
-          <button type="button" class="btn btn-primary btn-sm cms-inline-trigger" data-cms-tab="sertifikat">
+          <button type="button" class="btn btn-primary btn-sm cms-inline-trigger" data-cms-tab="sertifikat" hidden>
             + Tambah Sertifikat
           </button>
         </div>
@@ -188,7 +189,7 @@
           </div>
           <div class="contact-right">
             <div class="contact-links" id="kontak-links"></div>
-            <button type="button" class="btn-link cms-inline-trigger" data-cms-tab="profil">Edit Kontak</button>
+            <button type="button" class="btn-link cms-inline-trigger" data-cms-tab="profil" hidden>Edit Kontak</button>
           </div>
         </div>
       </div>
@@ -198,7 +199,7 @@
   <footer class="footer">
     <div class="container footer-inner">
       <p id="footer-text">&copy; <span id="footer-year"></span> <span id="footer-owner">Raihan Nusantara</span>. Dibangun dengan HTML, CSS &amp; JS statis.</p>
-      <button type="button" class="btn-link footer-cms-link" id="footer-open-cms">CMS Studio</button>
+      <button type="button" class="btn-link footer-cms-link" id="footer-open-cms" hidden>CMS Studio</button>
     </div>
   </footer>
 
