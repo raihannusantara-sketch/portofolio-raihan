@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111719">
+  <meta name="description" content="Portofolio Raihan Nusantara — Pengalaman, proyek web, keahlian, dan sertifikat.">
+  <title>Raihan Nusantara — Portofolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#beranda" class="brand" id="nav-brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span id="nav-brand-text">RAIHAN</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Navigasi utama">
+        <a href="#tentang" class="nav-link">Tentang</a>
+        <a href="#pengalaman" class="nav-link">Pengalaman</a>
+        <a href="#proyek" class="nav-link">Proyek</a>
+        <a href="#sertifikat" class="nav-link">Sertifikat</a>
+        <a href="#kontak" class="nav-link">Kontak</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Ganti tema gelap atau terang"
+          title="Ganti tema"
+        >
+          <span id="theme-icon" aria-hidden="true">&#9788;</span>
+        </button>
+
+        <button
+          type="button"
+          class="btn btn-cms btn-sm"
+          id="btn-open-cms"
+          title="Buka CMS Studio untuk tambah & edit data"
+        >
+          <span aria-hidden="true">+</span> Kelola CMS
+        </button>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="beranda">
+    <!-- Hero / Tentang -->
+    <section class="section hero" id="tentang">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="hero-status">Terbuka untuk peluang &amp; kolaborasi</span>
+          </div>
+          <span class="eyebrow" id="hero-role">Undergraduate Teknik Informatika</span>
+          <h1 class="hero-title" id="hero-name">Raihan Nusantara</h1>
+          <p class="hero-desc" id="hero-desc"></p>
+
+          <div class="hero-actions">
+            <a href="#proyek" class="btn btn-primary">Lihat Proyek</a>
+            <a href="assets/cv/cv.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline" id="btn-cv">Lihat CV</a>
+            <button type="button" class="btn btn-ghost cms-inline-trigger" data-cms-tab="profil" hidden>Edit Profil</button>
+          </div>
+
+          <div class="hero-stats" id="hero-stats" aria-label="Ringkasan statistik"></div>
+        </div>
+
+        <div class="hero-media">
+          <div class="avatar-glow" aria-hidden="true"></div>
+          <div class="avatar-frame">
+            <img
+              src="assets/img/foto.jpg"
+              alt="Foto profil Raihan Nusantara"
+              class="avatar-img"
+              id="hero-photo"
+              loading="eager"
+            >
+            <div class="avatar-fallback" id="avatar-fallback" aria-hidden="true">R</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pengalaman, Pendidikan & Keahlian -->
+    <section class="section section-alt" id="pengalaman">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-kicker">REKAM JEJAK</span>
+            <h2 class="section-title">Pengalaman &amp; Latar Belakang</h2>
+            <p class="section-subtitle">Pengalaman kerja, pendidikan, serta keahlian teknis dan operasional.</p>
+          </div>
+          <button type="button" class="btn btn-outline btn-sm cms-inline-trigger" data-cms-tab="pengalaman">
+            + Tambah Pengalaman
+          </button>
+        </div>
+
+        <div class="timeline" id="pengalaman-list"></div>
+
+        <div class="resume-subgrid">
+          <div class="resume-panel">
+            <div class="panel-head">
+              <h3 class="resume-panel-title">Pendidikan</h3>
+              <button type="button" class="btn-link cms-inline-trigger" data-cms-tab="pendidikan">+ Tambah</button>
+            </div>
+            <div class="edu-list" id="pendidikan-list"></div>
+          </div>
+
+          <div class="resume-panel">
+            <div class="panel-head">
+              <h3 class="resume-panel-title">Keahlian</h3>
+              <button type="button" class="btn-link cms-inline-trigger" data-cms-tab="keahlian">+ Tambah</button>
+            </div>
+            <div class="skills-wrap" id="keahlian-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyek -->
+    <section class="section" id="proyek">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-kicker">KARYA &amp; DEMO</span>
+            <h2 class="section-title">Proyek Web</h2>
+            <p class="section-subtitle">Kumpulan aplikasi dan proyek yang pernah dibangun.</p>
+          </div>
+          <button type="button" class="btn btn-primary btn-sm cms-inline-trigger" data-cms-tab="proyek">
+            + Tambah Proyek
+          </button>
+        </div>
+
+        <div class="card-grid proyek-grid" id="proyek-list"></div>
+      </div>
+    </section>
+
+    <!-- Sertifikat -->
+    <section class="section section-alt" id="sertifikat">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-kicker">SERTIFIKASI &amp; SEMINAR</span>
+            <h2 class="section-title">Sertifikat</h2>
+            <p class="section-subtitle">Dikelompokkan per kategori dan diurutkan dari yang terbaru.</p>
+          </div>
+          <button type="button" class="btn btn-primary btn-sm cms-inline-trigger" data-cms-tab="sertifikat">
+            + Tambah Sertifikat
+          </button>
+        </div>
+
+        <div class="filter-bar" id="sertifikat-filters" role="tablist" aria-label="Filter kategori sertifikat"></div>
+        <div class="card-grid sertifikat-grid" id="sertifikat-list"></div>
+
+        <div class="section-more" id="sertifikat-more-wrap" hidden>
+          <button type="button" class="btn btn-outline" id="btn-sertifikat-more">Lihat semua</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section class="section" id="kontak">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <span class="section-kicker">TERHUBUNG</span>
+            <h2 class="section-title">Mari Berkolaborasi</h2>
+            <p class="section-subtitle">Hubungi saya untuk diskusi proyek, magang, atau peluang kerja.</p>
+          </div>
+          <div class="contact-right">
+            <div class="contact-links" id="kontak-links"></div>
+            <button type="button" class="btn-link cms-inline-trigger" data-cms-tab="profil">Edit Kontak</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p id="footer-text">&copy; <span id="footer-year"></span> <span id="footer-owner">Raihan Nusantara</span>. Dibangun dengan HTML, CSS &amp; JS statis.</p>
+      <button type="button" class="btn-link footer-cms-link" id="footer-open-cms">CMS Studio</button>
+    </div>
+  </footer>
+
+  <!-- Modal Detail Proyek -->
+  <div class="modal-backdrop" id="proyek-modal" role="dialog" aria-modal="true" aria-labelledby="proyek-modal-title" hidden>
+    <div class="modal-dialog modal-proyek">
+      <button type="button" class="modal-close" data-close-modal="proyek-modal" aria-label="Tutup detail proyek">&times;</button>
+      <div class="modal-body" id="proyek-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Modal Zoom Sertifikat -->
+  <div class="modal-backdrop" id="sertifikat-modal" role="dialog" aria-modal="true" aria-labelledby="sertifikat-modal-title" hidden>
+    <div class="modal-dialog modal-sertifikat">
+      <button type="button" class="modal-close" data-close-modal="sertifikat-modal" aria-label="Tutup pratinjau sertifikat">&times;</button>
+      <div class="modal-body" id="sertifikat-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Modal CMS Studio -->
+  <div class="modal-backdrop" id="cms-modal" role="dialog" aria-modal="true" aria-labelledby="cms-modal-title" hidden>
+    <div class="modal-dialog modal-cms">
+      <div class="cms-header">
+        <div>
+          <span class="section-kicker">THE PORTFOLIO STUDIO</span>
+          <h2 class="cms-title" id="cms-modal-title">CMS Portofolio</h2>
+          <p class="cms-subtitle" id="cms-sync-status">Perubahan langsung tampil dan tersimpan otomatis di browser.</p>
+        </div>
+        <button type="button" class="modal-close cms-close-static" data-close-modal="cms-modal" aria-label="Tutup CMS Studio">&times;</button>
+      </div>
+
+      <div class="cms-toolbar">
+        <div class="cms-tabs" id="cms-tabs" role="tablist">
+          <button type="button" class="cms-tab is-active" data-tab="proyek">Proyek</button>
+          <button type="button" class="cms-tab" data-tab="sertifikat">Sertifikat</button>
+          <button type="button" class="cms-tab" data-tab="pengalaman">Pengalaman</button>
+          <button type="button" class="cms-tab" data-tab="pendidikan">Pendidikan</button>
+          <button type="button" class="cms-tab" data-tab="keahlian">Keahlian</button>
+          <button type="button" class="cms-tab" data-tab="profil">Profil &amp; Kontak</button>
+          <button type="button" class="cms-tab" data-tab="publish">Publish / Backup</button>
+        </div>
+      </div>
+
+      <div class="cms-content" id="cms-content"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="cms-toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
