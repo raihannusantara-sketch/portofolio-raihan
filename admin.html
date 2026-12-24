@@ -26,57 +26,66 @@
       </div>
 
       <span class="section-kicker">ADMIN DASHBOARD</span>
-      <h1 class="admin-gate-title">Kelola Portofolio Tanpa Ngoding</h1>
+      <h1 class="admin-gate-title">Masuk Admin Portofolio</h1>
       <p class="admin-gate-desc">
-        Masuk dengan <strong>GitHub Token</strong> milik Anda agar setiap perubahan (proyek, pengalaman, sertifikat, foto) bisa langsung di-publish ke GitHub Pages.
+        Cukup tempel <strong>Kunci Akses GitHub</strong> sekali saja. Selanjutnya browser Anda otomatis langsung masuk dan bisa klik <strong>Publish</strong> tanpa ngoding.
       </p>
 
       <form class="cms-form" id="admin-login-form">
-        <div class="form-row-2">
-          <div class="form-field">
-            <label for="login-owner">GitHub Username / Owner</label>
-            <input class="cms-input" id="login-owner" value="raihannusantara-sketch" required>
+        <div class="form-field">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;">
+            <label for="login-token">Kunci Akses GitHub *</label>
+            <a
+              href="https://github.com/settings/tokens/new?scopes=repo&description=Portofolio+Raihan+CMS"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-link"
+            >
+              Ambil Kunci Akses (1 Klik) &nearr;
+            </a>
           </div>
-          <div class="form-field">
-            <label for="login-repo">Nama Repository</label>
-            <input class="cms-input" id="login-repo" value="portofolio-raihan" required>
-          </div>
-        </div>
-
-        <div class="form-row-2">
-          <div class="form-field">
-            <label for="login-branch">Branch</label>
-            <input class="cms-input" id="login-branch" value="main" required>
-          </div>
-          <div class="form-field">
-            <label for="login-token">GitHub Personal Access Token *</label>
-            <input class="cms-input" type="password" id="login-token" placeholder="github_pat_... atau ghp_..." autocomplete="off" required>
-          </div>
+          <input class="cms-input" type="password" id="login-token" placeholder="Tempel token di sini (ghp_... atau github_pat_...)" autocomplete="off" required>
         </div>
 
         <label class="admin-check">
           <input type="checkbox" id="login-remember" checked>
-          <span>Ingat koneksi di browser ini (disimpan hanya di perangkat Anda)</span>
+          <span>Ingat di browser ini (cukup isi 1 kali)</span>
         </label>
+
+        <details class="admin-guide" style="margin-top:0.15rem;">
+          <summary>Pengaturan Repository (Otomatis: raihannusantara-sketch/portofolio-raihan)</summary>
+          <div class="form-row-2" style="margin-top:0.75rem;">
+            <div class="form-field">
+              <label for="login-owner">GitHub Username</label>
+              <input class="cms-input" id="login-owner" value="raihannusantara-sketch" required>
+            </div>
+            <div class="form-field">
+              <label for="login-repo">Repository</label>
+              <input class="cms-input" id="login-repo" value="portofolio-raihan" required>
+            </div>
+          </div>
+          <div class="form-field" style="margin-top:0.65rem;">
+            <label for="login-branch">Branch</label>
+            <input class="cms-input" id="login-branch" value="main" required>
+          </div>
+        </details>
 
         <p class="admin-error" id="login-error" hidden></p>
 
         <div class="cms-form-actions">
-          <button type="submit" class="btn btn-primary" id="btn-login-github">Masuk &amp; Hubungkan GitHub</button>
+          <button type="submit" class="btn btn-primary" id="btn-login-github">Masuk Admin</button>
           <button type="button" class="btn btn-outline" id="btn-login-local">Mode Offline / Lokal</button>
         </div>
       </form>
 
-      <details class="admin-guide">
-        <summary>Cara buat GitHub Token dalam 1 menit (Gratis)</summary>
+      <div class="admin-guide">
+        <strong style="color:var(--primary-bright);">Cara super cepat (3 langkah, cukup sekali):</strong>
         <ol>
-          <li>Buka <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">GitHub Fine-grained Tokens</a>.</li>
-          <li>Isi nama token (bebas, misal <code>cms-portofolio</code>) dan pilih masa berlaku.</li>
-          <li>Di bagian <strong>Repository access</strong>, pilih <strong>Only select repositories</strong> &rarr; <code>portofolio-raihan</code>.</li>
-          <li>Di <strong>Repository permissions</strong>, ubah <strong>Contents</strong> menjadi <strong>Read and write</strong>.</li>
-          <li>Klik <strong>Generate token</strong>, lalu salin dan tempel di kolom atas.</li>
+          <li>Klik <a href="https://github.com/settings/tokens/new?scopes=repo&description=Portofolio+Raihan+CMS" target="_blank" rel="noopener noreferrer"><strong>Ambil Kunci Akses (1 Klik)</strong></a> (semua izin sudah tercentang otomatis).</li>
+          <li>Scroll ke bawah, klik <strong>Generate token</strong>, lalu salin kodenya.</li>
+          <li>Tempel di kolom atas dan klik <strong>Masuk Admin</strong>.</li>
         </ol>
-      </details>
+      </div>
 
       <div class="admin-gate-footer">
         <a href="index.html" class="btn-link">&larr; Kembali ke Portofolio Publik</a>

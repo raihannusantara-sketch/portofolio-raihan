@@ -1423,29 +1423,35 @@ document.addEventListener("DOMContentLoaded", () => {
               `
               : `
                 <p class="cms-help" style="margin-bottom:0.9rem;">
-                  Belum terhubung ke GitHub Token. Masukkan token Anda di bawah agar bisa langsung Publish tanpa coding.
+                  Belum terhubung ke GitHub. Tempel Kunci Akses GitHub Anda sekali saja agar bisa langsung Publish tanpa coding.
                 </p>
                 <form class="cms-form" id="pub-connect-form">
-                  <div class="form-row-2">
-                    <div class="form-field">
-                      <label for="pub-owner">Username</label>
-                      <input class="cms-input" id="pub-owner" value="raihannusantara-sketch" required>
+                  <div class="form-field">
+                    <div style="display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;">
+                      <label for="pub-token">Kunci Akses GitHub *</label>
+                      <a href="https://github.com/settings/tokens/new?scopes=repo&description=Portofolio+Raihan+CMS" target="_blank" rel="noopener noreferrer" class="btn-link">
+                        Ambil Kunci Akses (1 Klik) &nearr;
+                      </a>
                     </div>
-                    <div class="form-field">
-                      <label for="pub-repo">Repository</label>
-                      <input class="cms-input" id="pub-repo" value="portofolio-raihan" required>
-                    </div>
+                    <input class="cms-input" type="password" id="pub-token" required placeholder="ghp_... atau github_pat_...">
                   </div>
-                  <div class="form-row-2">
-                    <div class="form-field">
+                  <details class="admin-guide">
+                    <summary>Pengaturan Repository (raihannusantara-sketch/portofolio-raihan)</summary>
+                    <div class="form-row-2" style="margin-top:0.75rem;">
+                      <div class="form-field">
+                        <label for="pub-owner">Username</label>
+                        <input class="cms-input" id="pub-owner" value="raihannusantara-sketch" required>
+                      </div>
+                      <div class="form-field">
+                        <label for="pub-repo">Repository</label>
+                        <input class="cms-input" id="pub-repo" value="portofolio-raihan" required>
+                      </div>
+                    </div>
+                    <div class="form-field" style="margin-top:0.65rem;">
                       <label for="pub-branch">Branch</label>
                       <input class="cms-input" id="pub-branch" value="main" required>
                     </div>
-                    <div class="form-field">
-                      <label for="pub-token">GitHub Token *</label>
-                      <input class="cms-input" type="password" id="pub-token" required placeholder="github_pat_...">
-                    </div>
-                  </div>
+                  </details>
                   <div class="cms-form-actions">
                     <button type="submit" class="btn btn-primary btn-sm">Hubungkan GitHub</button>
                   </div>
@@ -1619,7 +1625,7 @@ document.addEventListener("DOMContentLoaded", () => {
       } finally {
         if (btn) {
           btn.disabled = false;
-          btn.textContent = "Masuk & Hubungkan GitHub";
+          btn.textContent = "Masuk Admin";
         }
       }
     });
