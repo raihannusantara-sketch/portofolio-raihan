@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111719">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Admin Dashboard — Portofolio Raihan</title>
+  <link rel="stylesheet" href="css/style.css?v=20261225-public">
+  <link rel="stylesheet" href="css/admin.css?v=20261225-admin">
+</head>
+<body class="admin-body">
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Login / Hubungkan GitHub -->
+  <section class="admin-gate" id="admin-gate">
+    <div class="admin-gate-card">
+      <div class="admin-gate-top">
+        <a href="index.html" class="brand">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>RAIHAN CMS</span>
+        </a>
+        <button type="button" class="icon-btn" id="gate-theme-toggle" aria-label="Ganti tema" title="Ganti tema">
+          <span id="theme-icon" aria-hidden="true">&#9788;</span>
+        </button>
+      </div>
+
+      <span class="section-kicker">ADMIN DASHBOARD</span>
+      <h1 class="admin-gate-title">Kelola Portofolio Tanpa Ngoding</h1>
+      <p class="admin-gate-desc">
+        Masuk dengan <strong>GitHub Token</strong> milik Anda agar setiap perubahan (proyek, pengalaman, sertifikat, foto) bisa langsung di-publish ke GitHub Pages.
+      </p>
+
+      <form class="cms-form" id="admin-login-form">
+        <div class="form-row-2">
+          <div class="form-field">
+            <label for="login-owner">GitHub Username / Owner</label>
+            <input class="cms-input" id="login-owner" value="raihannusantara-sketch" required>
+          </div>
+          <div class="form-field">
+            <label for="login-repo">Nama Repository</label>
+            <input class="cms-input" id="login-repo" value="portofolio-raihan" required>
+          </div>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-field">
+            <label for="login-branch">Branch</label>
+            <input class="cms-input" id="login-branch" value="main" required>
+          </div>
+          <div class="form-field">
+            <label for="login-token">GitHub Personal Access Token *</label>
+            <input class="cms-input" type="password" id="login-token" placeholder="github_pat_... atau ghp_..." autocomplete="off" required>
+          </div>
+        </div>
+
+        <label class="admin-check">
+          <input type="checkbox" id="login-remember" checked>
+          <span>Ingat koneksi di browser ini (disimpan hanya di perangkat Anda)</span>
+        </label>
+
+        <p class="admin-error" id="login-error" hidden></p>
+
+        <div class="cms-form-actions">
+          <button type="submit" class="btn btn-primary" id="btn-login-github">Masuk &amp; Hubungkan GitHub</button>
+          <button type="button" class="btn btn-outline" id="btn-login-local">Mode Offline / Lokal</button>
+        </div>
+      </form>
+
+      <details class="admin-guide">
+        <summary>Cara buat GitHub Token dalam 1 menit (Gratis)</summary>
+        <ol>
+          <li>Buka <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">GitHub Fine-grained Tokens</a>.</li>
+          <li>Isi nama token (bebas, misal <code>cms-portofolio</code>) dan pilih masa berlaku.</li>
+          <li>Di bagian <strong>Repository access</strong>, pilih <strong>Only select repositories</strong> &rarr; <code>portofolio-raihan</code>.</li>
+          <li>Di <strong>Repository permissions</strong>, ubah <strong>Contents</strong> menjadi <strong>Read and write</strong>.</li>
+          <li>Klik <strong>Generate token</strong>, lalu salin dan tempel di kolom atas.</li>
+        </ol>
+      </details>
+
+      <div class="admin-gate-footer">
+        <a href="index.html" class="btn-link">&larr; Kembali ke Portofolio Publik</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Admin Dashboard -->
+  <div class="admin-shell" id="admin-app" hidden>
+    <header class="admin-topbar">
+      <div class="admin-topbar-left">
+        <a href="index.html" class="brand" title="Lihat Portofolio Publik">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>RAIHAN CMS</span>
+        </a>
+        <span class="admin-conn-badge" id="admin-conn-badge">Mode Lokal</span>
+      </div>
+
+      <div class="admin-topbar-actions">
+        <button type="button" class="btn btn-primary btn-sm" id="btn-quick-publish">
+          Publish ke GitHub
+        </button>
+        <a href="index.html?preview=draft" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+          Preview Draft
+        </a>
+        <a href="index.html" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">
+          Web Publik &nearr;
+        </a>
+        <button type="button" class="icon-btn" id="admin-theme-toggle" aria-label="Ganti tema" title="Ganti tema">
+          <span id="admin-theme-icon" aria-hidden="true">&#9788;</span>
+        </button>
+        <button type="button" class="btn btn-danger btn-sm" id="btn-admin-logout">Keluar</button>
+      </div>
+    </header>
+
+    <div class="admin-workspace">
+      <aside class="admin-sidebar" aria-label="Menu Admin CMS">
+        <nav class="admin-nav" id="admin-nav">
+          <button type="button" class="admin-nav-item is-active" data-section="overview">Ringkasan</button>
+          <button type="button" class="admin-nav-item" data-section="proyek">Proyek Web</button>
+          <button type="button" class="admin-nav-item" data-section="pengalaman">Pengalaman</button>
+          <button type="button" class="admin-nav-item" data-section="sertifikat">Sertifikat</button>
+          <button type="button" class="admin-nav-item" data-section="pendidikan">Pendidikan</button>
+          <button type="button" class="admin-nav-item" data-section="keahlian">Keahlian</button>
+          <button type="button" class="admin-nav-item" data-section="profil">Profil &amp; Kontak</button>
+          <button type="button" class="admin-nav-item" data-section="publish">Publish &amp; Backup</button>
+        </nav>
+
+        <div class="admin-sidebar-note" id="admin-sync-note">
+          Perubahan tersimpan sebagai draft lokal sampai Anda klik <strong>Publish ke GitHub</strong>.
+        </div>
+      </aside>
+
+      <main class="admin-main">
+        <div class="admin-status-bar" id="admin-status-bar" hidden></div>
+        <div id="admin-view"></div>
+      </main>
+    </div>
+  </div>
+
+  <div class="toast" id="cms-toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/shared.js?v=20261225"></script>
+  <script src="js/admin.js?v=20261225"></script>
+</body>
+</html>

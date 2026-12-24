@@ -1,78 +1,48 @@
-# Portofolio Statis
+# Portofolio Statis + Admin CMS (GitHub Pages)
 
-Website portofolio statis menggunakan HTML, CSS, dan JavaScript murni dengan path relatif sehingga dapat dibuka langsung (`index.html`) maupun di-deploy ke GitHub Pages.
+Website portofolio statis dengan dua halaman terpisah:
+- **Halaman Publik (`index.html`)**: Tampilan bersih untuk pengunjung (`https://raihannusantara-sketch.github.io/portofolio-raihan/`).
+- **Dashboard Admin (`admin.html`)**: Panel CMS untuk menambah/mengedit pengalaman, proyek, sertifikat, pendidikan, keahlian, profil, dan kontak **tanpa perlu edit kode** (`https://raihannusantara-sketch.github.io/portofolio-raihan/admin.html`).
 
 ## Struktur Folder
 
 ```text
 .
-├── index.html
+├── index.html           # Dashboard publik
+├── admin.html           # Dashboard admin (CMS + Auto-Publish GitHub)
 ├── css/
-│   └── style.css
+│   ├── style.css        # Gaya tema publik (Dark/Light mode)
+│   └── admin.css        # Gaya khusus Dashboard Admin
 ├── js/
-│   ├── data.js          # Data pengalaman, proyek, sertifikat
-│   └── script.js        # Interaksi: menu, filter, modal
+│   ├── data.js          # Data profil, kontak, pengalaman, proyek, sertifikat
+│   ├── shared.js        # Utilitas bersama & kompresi gambar
+│   ├── script.js        # Interaksi halaman publik
+│   └── admin.js         # Logika Admin CMS & GitHub Auto-Publish
 ├── assets/
 │   ├── img/
-│   │   ├── foto.jpg     # Foto profil portofolio
-│   │   ├── foto-cv-kemeja-hitam.jpg # Foto khusus CV
-│   │   └── portfolio-qr.svg # QR code ke portofolio online
+│   │   └── foto.jpg
 │   ├── cv/
-│   │   ├── cv.html      # CV yang bisa dicetak/disimpan sebagai PDF
-│   │   └── cv.pdf       # PDF terbaru dari CV HTML
-│   ├── sertifikat/      # File gambar/PDF sertifikat (masukkan sendiri)
-│   └── proyek/
-│       ├── proyek-1/
-│       │   ├── info.txt
-│       │   ├── 01.png
-│       │   └── 02.png
-│       └── proyek-2/
+│   │   └── cv.html
+│   ├── sertifikat/      # File gambar/PDF sertifikat
+│   └── proyek/          # Folder screenshot proyek
 └── README.md
 ```
 
-## Hosting di GitHub Pages
+## Cara Pakai Dashboard Admin (`admin.html`) Tanpa Ngoding
 
-Setelah GitHub Pages diaktifkan, workflow `.github/workflows/deploy-pages.yml` menerbitkan website otomatis setiap ada push ke branch `main` (atau bisa dijalankan manual dari tab **Actions**). Untuk pertama kali, buka **Settings → Pages → Build and deployment**, pilih **GitHub Actions** sebagai source. Pastikan repo publik jika menggunakan GitHub Free.
-
-Setelah workflow berhasil, website tersedia di `https://raihannusantara-sketch.github.io/portofolio-raihan/`. Konten website dan file yang ada di repo dapat diakses publik.
+1. Buka `admin.html` (misalnya `https://raihannusantara-sketch.github.io/portofolio-raihan/admin.html` atau `http://localhost:5173/admin.html`).
+2. Masuk menggunakan **GitHub Personal Access Token** (Fine-grained token dengan akses **Contents: Read and write** khusus ke repository `portofolio-raihan`).
+   - Token hanya disimpan di browser perangkat Anda (`localStorage` / `sessionStorage`) dan diverifikasi langsung oleh server GitHub.
+   - Untuk penggunaan lokal/offline tanpa token, pilih **Mode Offline / Lokal**.
+3. Tambah, edit, hapus, atau ubah urutan **Proyek**, **Pengalaman**, **Sertifikat**, **Pendidikan**, **Keahlian**, dan **Profil & Kontak**. Upload gambar akan otomatis dikompres.
+4. Klik **Publish ke GitHub**: semua perubahan `js/data.js` beserta file gambar/PDF baru langsung di-commit ke branch `main` dan otomatis di-deploy oleh GitHub Actions ke halaman publik.
 
 ## Aturan Penamaan & Path
 
 - Gunakan **huruf kecil semua**, **tanpa spasi**, dan pakai **tanda hubung (`-`)** untuk semua nama file dan folder (contoh: `sertifikat-web-dasar.png`, `proyek-kasir-toko/`).
 - Gunakan **path relatif** (contoh: `assets/img/foto.jpg`, bukan `/assets/img/foto.jpg`) agar berjalan normal di GitHub Pages dan saat dibuka langsung di browser.
 
-## Mengelola Konten Lewat CMS Studio
+## Cara Menambah Proyek / Sertifikat Secara Manual
 
-Website ini memiliki **CMS Studio lokal** tanpa perlu backend atau login server. CMS hanya aktif saat website dibuka lewat `file://` atau `localhost`; pada hosting publik, kontrol CMS disembunyikan dan data selalu dibaca dari `js/data.js`.
-
-1. Buka website secara lokal melalui `file://` atau `localhost`, lalu klik **`+ Kelola CMS`** (atau buka URL `#cms`). Kontrol CMS tidak tersedia di hosting publik.
-2. Tambah, edit, atau hapus **Proyek**, **Sertifikat**, **Pengalaman**, **Pendidikan**, **Keahlian**, maupun **Profil & Kontak**. Upload gambar di CMS akan dikompres otomatis.
-3. Saat dikelola secara lokal, perubahan langsung tampil dan tersimpan di browser (`localStorage`).
-4. Untuk mempublikasikan perubahan ke **GitHub Pages** agar terlihat oleh semua pengunjung:
-   - Buka tab **Publish / Backup** di CMS Studio.
-   - Klik **Simpan ke `js/data.js`** (atau **Download `data.js`**) lalu timpa file `js/data.js` di folder proyek sebelum commit & push.
-
-## Cara Menambah Proyek Baru (Manual via File)
-
-1. Buat folder baru di dalam `assets/proyek/` dengan nama huruf kecil dan tanda hubung, misalnya `assets/proyek/proyek-3/`.
-2. Salin atau buat file `info.txt` di dalam folder proyek tersebut dengan format berikut:
-   ```text
-   Judul:
-   Deskripsi:
-   Peran saya:
-   Fitur utama:
-   - 
-   - 
-   Teknologi:
-   Link demo:
-   Link GitHub:
-   ```
-3. Masukkan screenshot proyek ke folder yang sama dengan penamaan berurutan (`01.png`, `02.png`, dst.). Kompres gambar terlebih dahulu agar halaman tetap ringan.
-4. Tambahkan entri proyek baru ke array `proyek` di `js/data.js` menggunakan path relatif menuju screenshot di `assets/proyek/<nama-folder>/`.
-
-## Cara Menambah Sertifikat Baru
-
-1. Masukkan file sertifikat (gambar seperti `.jpg`/`.png`/`.webp` atau `.pdf`) ke folder `assets/sertifikat/`.
-2. Pastikan nama file menggunakan huruf kecil dan tanda hubung (contoh: `dicoding-belajar-dasar-web.jpg` atau `bnsp-web-developer.pdf`). Kompres file gambar agar ukurannya ringan.
-3. Tambahkan entri sertifikat ke array `sertifikat` di `js/data.js` (berisi judul/nama sertifikat, penerbit, tahun, kategori, dan path relatif file di `assets/sertifikat/...`).
-
+1. Proyek: buat folder `assets/proyek/<nama-proyek>/`, isi `info.txt` (`Judul`, `Deskripsi`, `Peran saya`, `Fitur utama`, `Teknologi`, `Link demo`, `Link GitHub`) serta screenshot (`01.png`, `02.png`), lalu daftarkan di array `proyek` pada `js/data.js`.
+2. Sertifikat: taruh file gambar/PDF ke `assets/sertifikat/` lalu daftarkan di array `sertifikat` pada `js/data.js`.

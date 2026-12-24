@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#111719">
   <meta name="description" content="Portofolio Raihan Nusantara — Pengalaman, proyek web, keahlian, dan sertifikat.">
   <title>Raihan Nusantara — Portofolio</title>
-  <link rel="stylesheet" href="css/style.css?v=20261225-cms-hidden">
+  <link rel="stylesheet" href="css/style.css?v=20261225-public">
 </head>
 <body>
   <div class="bg-grid" aria-hidden="true"></div>
@@ -35,16 +35,6 @@
           title="Ganti tema"
         >
           <span id="theme-icon" aria-hidden="true">&#9788;</span>
-        </button>
-
-        <button
-          type="button"
-          class="btn btn-cms btn-sm"
-          id="btn-open-cms"
-          hidden
-          title="Buka CMS Studio untuk tambah & edit data"
-        >
-          <span aria-hidden="true">+</span> Kelola CMS
         </button>
 
         <button
@@ -79,7 +69,6 @@
           <div class="hero-actions">
             <a href="#proyek" class="btn btn-primary">Lihat Proyek</a>
             <a href="assets/cv/cv.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline" id="btn-cv">Lihat CV</a>
-            <button type="button" class="btn btn-ghost cms-inline-trigger" data-cms-tab="profil" hidden>Edit Profil</button>
           </div>
 
           <div class="hero-stats" id="hero-stats" aria-label="Ringkasan statistik"></div>
@@ -110,9 +99,6 @@
             <h2 class="section-title">Pengalaman &amp; Latar Belakang</h2>
             <p class="section-subtitle">Pengalaman kerja, pendidikan, serta keahlian teknis dan operasional.</p>
           </div>
-          <button type="button" class="btn btn-outline btn-sm cms-inline-trigger" data-cms-tab="pengalaman" hidden>
-            + Tambah Pengalaman
-          </button>
         </div>
 
         <div class="timeline" id="pengalaman-list"></div>
@@ -121,7 +107,6 @@
           <div class="resume-panel">
             <div class="panel-head">
               <h3 class="resume-panel-title">Pendidikan</h3>
-              <button type="button" class="btn-link cms-inline-trigger" data-cms-tab="pendidikan" hidden>+ Tambah</button>
             </div>
             <div class="edu-list" id="pendidikan-list"></div>
           </div>
@@ -129,7 +114,6 @@
           <div class="resume-panel">
             <div class="panel-head">
               <h3 class="resume-panel-title">Keahlian</h3>
-              <button type="button" class="btn-link cms-inline-trigger" data-cms-tab="keahlian" hidden>+ Tambah</button>
             </div>
             <div class="skills-wrap" id="keahlian-list"></div>
           </div>
@@ -146,9 +130,6 @@
             <h2 class="section-title">Proyek Web</h2>
             <p class="section-subtitle">Kumpulan aplikasi dan proyek yang pernah dibangun.</p>
           </div>
-          <button type="button" class="btn btn-primary btn-sm cms-inline-trigger" data-cms-tab="proyek" hidden>
-            + Tambah Proyek
-          </button>
         </div>
 
         <div class="card-grid proyek-grid" id="proyek-list"></div>
@@ -164,9 +145,6 @@
             <h2 class="section-title">Sertifikat</h2>
             <p class="section-subtitle">Dikelompokkan per kategori dan diurutkan dari yang terbaru.</p>
           </div>
-          <button type="button" class="btn btn-primary btn-sm cms-inline-trigger" data-cms-tab="sertifikat" hidden>
-            + Tambah Sertifikat
-          </button>
         </div>
 
         <div class="filter-bar" id="sertifikat-filters" role="tablist" aria-label="Filter kategori sertifikat"></div>
@@ -189,7 +167,6 @@
           </div>
           <div class="contact-right">
             <div class="contact-links" id="kontak-links"></div>
-            <button type="button" class="btn-link cms-inline-trigger" data-cms-tab="profil" hidden>Edit Kontak</button>
           </div>
         </div>
       </div>
@@ -199,7 +176,7 @@
   <footer class="footer">
     <div class="container footer-inner">
       <p id="footer-text">&copy; <span id="footer-year"></span> <span id="footer-owner">Raihan Nusantara</span>. Dibangun dengan HTML, CSS &amp; JS statis.</p>
-      <button type="button" class="btn-link footer-cms-link" id="footer-open-cms" hidden>CMS Studio</button>
+      <a href="admin.html" class="btn-link">Admin CMS</a>
     </div>
   </footer>
 
@@ -219,37 +196,8 @@
     </div>
   </div>
 
-  <!-- Modal CMS Studio -->
-  <div class="modal-backdrop" id="cms-modal" role="dialog" aria-modal="true" aria-labelledby="cms-modal-title" hidden>
-    <div class="modal-dialog modal-cms">
-      <div class="cms-header">
-        <div>
-          <span class="section-kicker">THE PORTFOLIO STUDIO</span>
-          <h2 class="cms-title" id="cms-modal-title">CMS Portofolio</h2>
-          <p class="cms-subtitle" id="cms-sync-status">Perubahan langsung tampil dan tersimpan otomatis di browser.</p>
-        </div>
-        <button type="button" class="modal-close cms-close-static" data-close-modal="cms-modal" aria-label="Tutup CMS Studio">&times;</button>
-      </div>
-
-      <div class="cms-toolbar">
-        <div class="cms-tabs" id="cms-tabs" role="tablist">
-          <button type="button" class="cms-tab is-active" data-tab="proyek">Proyek</button>
-          <button type="button" class="cms-tab" data-tab="sertifikat">Sertifikat</button>
-          <button type="button" class="cms-tab" data-tab="pengalaman">Pengalaman</button>
-          <button type="button" class="cms-tab" data-tab="pendidikan">Pendidikan</button>
-          <button type="button" class="cms-tab" data-tab="keahlian">Keahlian</button>
-          <button type="button" class="cms-tab" data-tab="profil">Profil &amp; Kontak</button>
-          <button type="button" class="cms-tab" data-tab="publish">Publish / Backup</button>
-        </div>
-      </div>
-
-      <div class="cms-content" id="cms-content"></div>
-    </div>
-  </div>
-
-  <div class="toast" id="cms-toast" role="status" aria-live="polite" hidden></div>
-
   <script src="js/data.js"></script>
-  <script src="js/script.js?v=20261225-project-link"></script>
+  <script src="js/shared.js?v=20261225"></script>
+  <script src="js/script.js?v=20261225-public"></script>
 </body>
 </html>
