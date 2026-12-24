@@ -466,7 +466,7 @@ document.addEventListener("DOMContentLoaded", () => {
       ${
         hasDemo || hasGithub
           ? `<div class="modal-links">
-              ${hasDemo ? `<a href="${escapeHtml(project.linkDemo)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Link Demo</a>` : ""}
+              ${hasDemo ? `<a href="${escapeHtml(project.linkDemo)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Kunjungi Website</a>` : ""}
               ${hasGithub ? `<a href="${escapeHtml(project.linkGithub)}" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Link GitHub</a>` : ""}
             </div>`
           : ""
@@ -804,7 +804,7 @@ document.addEventListener("DOMContentLoaded", () => {
             </div>
             <div class="form-row-2">
               <div class="form-field">
-                <label for="proj-demo">Link Demo (opsional)</label>
+                <label for="proj-demo">URL Website Proyek (opsional)</label>
                 <input class="cms-input" id="proj-demo" value="${escapeHtml(item?.linkDemo || "")}" placeholder="https://...">
               </div>
               <div class="form-field">
