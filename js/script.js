@@ -1204,7 +1204,7 @@ document.addEventListener("DOMContentLoaded", () => {
             </div>
             <div class="form-field">
               <label for="edu-periode">Periode *</label>
-              <input class="cms-input" id="edu-periode" required value="${escapeHtml(item?.periode || "")}" placeholder="2022 – Sekarang">
+              <input class="cms-input" id="edu-periode" required value="${escapeHtml(item?.periode || "")}" placeholder="2023 – 2027">
             </div>
             <div class="cms-form-actions">
               <button type="submit" class="btn btn-primary btn-sm">${item ? "Simpan Perubahan" : "+ Tambah Pendidikan"}</button>
