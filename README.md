@@ -14,10 +14,11 @@ Website portofolio statis menggunakan HTML, CSS, dan JavaScript murni dengan pat
 │   └── script.js        # Interaksi: menu, filter, modal
 ├── assets/
 │   ├── img/
-│   │   └── foto.jpg     # Foto profil (masukkan sendiri)
+│   │   ├── foto.jpg     # Foto profil portofolio
+│   │   └── foto-cv-kemeja-hitam.jpg # Foto khusus CV
 │   ├── cv/
 │   │   ├── cv.html      # CV yang bisa dicetak/disimpan sebagai PDF
-│   │   └── cv.pdf       # PDF CV lama
+│   │   └── cv.pdf       # PDF terbaru dari CV HTML
 │   ├── sertifikat/      # File gambar/PDF sertifikat (masukkan sendiri)
 │   └── proyek/
 │       ├── proyek-1/

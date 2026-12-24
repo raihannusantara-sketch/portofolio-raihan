@@ -7,7 +7,9 @@ const PORTFOLIO_DATA = {
     peran: "S1 Teknik Informatika",
     domisili: "Pamulang, Tangerang Selatan",
     deskripsi:
-      "Saya merupakan lulusan S1 Teknik Informatika di Universitas Pamulang yang memiliki minat di bidang teknologi informasi, pengembangan website, dan pengelolaan data. Memiliki pengalaman dalam mengembangkan aplikasi berbasis web serta memahami penggunaan PHP, C++, Python, Laravel, Django, MySQL, HTML, CSS, dan JavaScript. Pribadi yang teliti, bertanggung jawab, mampu bekerja secara individu maupun tim, serta memiliki semangat belajar dan beradaptasi yang tinggi.",
+      "Saya adalah individu yang memiliki ketertarikan pada teknologi, pengembangan digital, dan pemecahan masalah. Dengan latar belakang pendidikan S1 Teknik Informatika, saya terbiasa mengembangkan ide menjadi solusi yang praktis dan fungsional.\n\n" +
+      "Saya memiliki pengalaman dalam mengerjakan proyek pengembangan aplikasi berbasis web serta memahami proses kerja dan pengelolaan operasional. Saya senang mempelajari hal baru, terbuka terhadap tantangan, dan selalu berusaha memberikan hasil terbaik dalam setiap pekerjaan.\n\n" +
+      "Bagi saya, setiap pengalaman merupakan kesempatan untuk berkembang, meningkatkan kemampuan, dan menciptakan sesuatu yang bermanfaat.",
     foto: "assets/img/foto.jpg",
     cv: "assets/cv/cv.html"
   },
