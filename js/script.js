@@ -174,10 +174,14 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function applyCmsButtonVisibility() {
-    let hide = false;
-    try {
-      hide = !isLocalEditor || localStorage.getItem(CMS_HIDE_KEY) === "1";
-    } catch (_) {}
+    let hide = !isLocalEditor;
+    if (isLocalEditor) {
+      try {
+        hide = localStorage.getItem(CMS_HIDE_KEY) === "1";
+      } catch (error) {
+        console.warn("Could not read CMS visibility preference.", error);
+      }
+    }
     const btn = document.getElementById("btn-open-cms");
     if (btn) btn.hidden = hide;
     const footerBtn = document.getElementById("footer-open-cms");
