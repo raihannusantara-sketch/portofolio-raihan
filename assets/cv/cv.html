@@ -50,6 +50,23 @@
       object-fit: cover;
     }
 
+    .portfolio-link {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      margin-top: 12px;
+      color: #43515d;
+      font-size: 9pt;
+    }
+
+    .portfolio-link img {
+      display: block;
+      width: 24mm;
+      height: 24mm;
+    }
+
+    .portfolio-link p { margin: 0; }
+
     h1 {
       margin: 0;
       color: #173c4a;
@@ -91,8 +108,6 @@
     }
 
     p { margin: 0; }
-
-    .profile-section p + p { margin-top: 6px; }
 
     .entry { margin: 0 0 9px; }
 
@@ -161,7 +176,6 @@
       header { padding-bottom: 10px; }
       section { margin-top: 10px; }
       h2 { margin-bottom: 4px; }
-      .profile-section p + p { margin-top: 4px; }
       .entry { margin-bottom: 5px; }
       ul { margin-top: 2px; }
       li { margin: 1px 0; }
@@ -176,7 +190,7 @@
     <header>
       <div class="header-info">
         <h1>Raihan Nusantara</h1>
-        <p class="role">Lulusan S1 Teknik Informatika | Web Developer</p>
+        <p class="role">S1 Teknik Informatika | Web Developer</p>
         <div class="contact">
           <a href="mailto:raihannusantara@gmail.com">raihannusantara@gmail.com</a>
           <a href="tel:085693088633">085693088633</a>
@@ -188,9 +202,7 @@
 
     <section class="profile-section">
       <h2>Profil</h2>
-      <p>Saya adalah individu yang memiliki ketertarikan pada teknologi, pengembangan digital, dan pemecahan masalah. Dengan latar belakang pendidikan S1 Teknik Informatika, saya terbiasa mengembangkan ide menjadi solusi yang praktis dan fungsional.</p>
-      <p>Saya memiliki pengalaman dalam mengerjakan proyek pengembangan aplikasi berbasis web serta memahami proses kerja dan pengelolaan operasional. Saya senang mempelajari hal baru, terbuka terhadap tantangan, dan selalu berusaha memberikan hasil terbaik dalam setiap pekerjaan.</p>
-      <p>Bagi saya, setiap pengalaman merupakan kesempatan untuk berkembang, meningkatkan kemampuan, dan menciptakan sesuatu yang bermanfaat.</p>
+      <p>Saya memiliki latar belakang pendidikan S1 Teknik Informatika dan tertarik pada teknologi, pengembangan digital, serta pemecahan masalah. Berpengalaman mengerjakan proyek aplikasi web dan memahami pengelolaan operasional, saya senang belajar serta menciptakan solusi yang praktis dan bermanfaat.</p>
     </section>
 
     <section>
@@ -245,7 +257,7 @@
       <article class="entry">
         <div class="entry-head">
           <span class="entry-title">S1 Teknik Informatika</span>
-          <span class="period">2022 – 2027</span>
+          <span class="period">2023 – 2027</span>
         </div>
         <p class="organization">Universitas Pamulang | IPK 3.00</p>
       </article>
@@ -274,6 +286,13 @@
         <li>Leadership, Creativity, and Digital Personal Branding in the Era of AI — Universitas Pamulang, 2025.</li>
       </ul>
     </section>
+
+    <div class="portfolio-link">
+      <a href="https://raihannusantara-sketch.github.io/portofolio-raihan/" aria-label="Buka portofolio online">
+        <img src="../img/portfolio-qr.svg" alt="QR code untuk membuka portofolio Raihan Nusantara">
+      </a>
+      <p><strong>Portofolio Online</strong><br>Scan QR untuk melihat proyek dan karya saya.</p>
+    </div>
   </main>
   <button class="print-button" type="button" onclick="window.print()">Cetak / Simpan PDF</button>
 </body>

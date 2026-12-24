@@ -7,9 +7,7 @@ const PORTFOLIO_DATA = {
     peran: "S1 Teknik Informatika",
     domisili: "Pamulang, Tangerang Selatan",
     deskripsi:
-      "Saya adalah individu yang memiliki ketertarikan pada teknologi, pengembangan digital, dan pemecahan masalah. Dengan latar belakang pendidikan S1 Teknik Informatika, saya terbiasa mengembangkan ide menjadi solusi yang praktis dan fungsional.\n\n" +
-      "Saya memiliki pengalaman dalam mengerjakan proyek pengembangan aplikasi berbasis web serta memahami proses kerja dan pengelolaan operasional. Saya senang mempelajari hal baru, terbuka terhadap tantangan, dan selalu berusaha memberikan hasil terbaik dalam setiap pekerjaan.\n\n" +
-      "Bagi saya, setiap pengalaman merupakan kesempatan untuk berkembang, meningkatkan kemampuan, dan menciptakan sesuatu yang bermanfaat.",
+      "Saya memiliki latar belakang pendidikan S1 Teknik Informatika dan tertarik pada teknologi, pengembangan digital, serta pemecahan masalah. Berpengalaman mengerjakan proyek aplikasi web dan memahami pengelolaan operasional, saya senang belajar serta menciptakan solusi yang praktis dan bermanfaat.",
     foto: "assets/img/foto.jpg",
     cv: "assets/cv/cv.html"
   },
@@ -69,7 +67,7 @@ const PORTFOLIO_DATA = {
     {
       institusi: "Universitas Pamulang",
       keterangan: "S1 Teknik Informatika | IPK 3.00",
-      periode: "2022 – 2027"
+      periode: "2023 – 2027"
     },
     {
       institusi: "MAN 11 Jakarta",

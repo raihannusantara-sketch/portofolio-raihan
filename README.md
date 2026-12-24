@@ -15,7 +15,8 @@ Website portofolio statis menggunakan HTML, CSS, dan JavaScript murni dengan pat
 ├── assets/
 │   ├── img/
 │   │   ├── foto.jpg     # Foto profil portofolio
-│   │   └── foto-cv-kemeja-hitam.jpg # Foto khusus CV
+│   │   ├── foto-cv-kemeja-hitam.jpg # Foto khusus CV
+│   │   └── portfolio-qr.svg # QR code ke portofolio online
 │   ├── cv/
 │   │   ├── cv.html      # CV yang bisa dicetak/disimpan sebagai PDF
 │   │   └── cv.pdf       # PDF terbaru dari CV HTML
